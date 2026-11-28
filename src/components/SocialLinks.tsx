@@ -5,7 +5,7 @@ import QabilahIcon from '@/assets/images/icons/qabilah.svg?react';
 const socialLinks = [
   {
     icon: <FileUser size={24} />,
-    href: 'https://rxresu.me/ahmad-nidal/ahmad-nidal-cv-dotnet-sde',
+    href: 'https://resume.ahmad-nidal.com',
     label: 'See & Download My Resume'
   },
   {
